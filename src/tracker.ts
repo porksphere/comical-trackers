@@ -148,8 +148,9 @@ interface PageInfo {
 class AniListTracker extends TrackerBase<Settings> {
   readonly info: TrackerInfo = {
     id: "anilist",
-    name: "AniList",
-    version: "0.2.3",
+    // AniList's API terms ask a client that carries its name to say it is unofficial.
+    name: "AniList (unofficial)",
+    version: "0.2.4",
     contractVersion: "2.0.0",
     capabilities: ["library-sync", "status-sync", "search", "settings"],
     iconUrl: "https://anilist.co/img/icons/android-chrome-512x512.png",

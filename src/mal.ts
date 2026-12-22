@@ -131,8 +131,9 @@ const nextWindow = (offset: number, count: number, next: string | undefined): Cu
 class MalTracker extends TrackerBase<Settings> {
   readonly info: TrackerInfo = {
     id: "mal",
-    name: "MyAnimeList",
-    version: "0.2.3",
+    // Named for the service it syncs to, and marked as not MyAnimeList's own.
+    name: "MyAnimeList (unofficial)",
+    version: "0.2.4",
     contractVersion: "2.0.0",
     capabilities: ["library-sync", "status-sync", "search", "settings"],
     iconUrl: "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",

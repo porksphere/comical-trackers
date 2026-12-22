@@ -30,6 +30,10 @@ pre-adds a single registry), or add it from the app's registry settings. For the
 Both sync reading status, progress, and score, and support searching each service's catalog to
 link an existing entry.
 
+These trackers are unofficial. Comical is not affiliated with, endorsed by or sponsored by AniList
+or MyAnimeList; their names are used only to say which service a tracker syncs to. Each tracker
+uses the service's public API under that service's terms, with your own account.
+
 ## Development
 
 Requires the sibling [`comical`](https://github.com/porksphere/comical) repo checked out at
