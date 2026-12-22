@@ -20,6 +20,7 @@ on:
     paths:
       - 'src/**'
       - 'build.ts'
+      - 'notices.ts'
       - 'publish.ts'
       - 'package.json'
   workflow_dispatch: {}
@@ -84,8 +85,8 @@ jobs:
           #
           # Stage BEFORE comparing: `git diff` against the working tree cannot see untracked files,
           # and a freshly published version directory is untracked. `--cached` counts it as a change.
-          git add -A -- index.json trackers
-          if git diff --cached --quiet -I '"updated":' -- index.json trackers; then
+          git add -A -- index.json trackers THIRD_PARTY_NOTICES.md
+          if git diff --cached --quiet -I '"updated":' -- index.json trackers THIRD_PARTY_NOTICES.md; then
             echo "Registry unchanged (timestamp-only) — nothing to publish."
             exit 0
           fi

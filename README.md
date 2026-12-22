@@ -53,3 +53,8 @@ complete example), add it to `build.ts`, then publish. If the service supports P
 doesn't, an `oauth-pin` setting with no `exchange` falls back to an implicit-grant flow where the
 user pastes a token manually. Either way, **never hardcode a client secret** — a tracker bundle
 ships to every user's device/browser, so anything embedded in it is public.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). The published bundles include other people's packages; their notices
+are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and in each bundle's opening comment.
